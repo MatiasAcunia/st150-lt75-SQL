@@ -1,19 +1,29 @@
 # Algoritmos, estructuras de datos y SQL
 
-Repositorio de práctica con soluciones en Java y consultas SQL.
+Repositorio personal de práctica de programación, resolución de problemas algorítmicos y consultas SQL.
+
+Su objetivo es desarrollar habilidades de razonamiento algorítmico y manipulación de datos mediante ejercicios organizados por temática.
 
 ## Colecciones
 
-- [Striver 150](striver-150/): 150 ejercicios de estructuras de datos y algoritmos.
-- [Blind 75](blind-75/): 75 ejercicios de estructuras de datos y algoritmos.
+- [Striver 150](striver-150/): 150 problemas de algoritmos y estructuras de datos.
+- [Blind 75](blind-75/): 75 problemas de algoritmos y estructuras de datos.
 - [SQL Practice Set](sql/): 225 ejercicios de SQL.
 
-Los ejercicios están organizados en archivos individuales con enlaces a los enunciados originales. Las colecciones de Java pueden contener problemas en común.
+Los ejercicios están organizados en archivos individuales con enlaces a sus enunciados originales.
 
-## Ruta activa reducida (noviembre de 2026)
+## Ruta de aprendizaje
 
-La ruta de estudio acordada es **75 ejercicios DSA únicos + 75 ejercicios SQL**. Las clases 10–14 se mantienen y la selección evita repetir ejercicios comunes entre Striver y Blind.
+La selección activa comprende 75 ejercicios únicos de algoritmos y estructuras de datos y 75 ejercicios SQL. Las clases 10–14 se mantienen y se evita repetir problemas comunes entre colecciones.
 
-- [Lista curada y seguimiento: 75 DSA + 75 SQL](RUTA_CURADA_75_DSA_75_SQL.md)
+[Consultar ruta de aprendizaje y seguimiento](RUTA_CURADA_75_DSA_75_SQL.md)
 
-Las tres colecciones completas siguen disponibles como referencia, pero **no constituyen trabajo pendiente**. La selección curada es la autoridad para la ruta activa.
+Las colecciones completas se mantienen como referencia, no como trabajo pendiente ni como registro de ejercicios completados.
+
+## Tecnologías
+
+Java y SQL.
+
+## Estado
+
+Repositorio de aprendizaje en desarrollo continuo.
