@@ -6,9 +6,8 @@ Su objetivo es desarrollar habilidades de razonamiento algorítmico y manipulaci
 
 ## Colecciones
 
-- [Striver 150](striver-150/): 150 problemas de algoritmos y estructuras de datos.
-- [Blind 75](blind-75/): 75 problemas de algoritmos y estructuras de datos.
-- [SQL Practice Set](sql/): 225 ejercicios de SQL.
+- DSA 75: problemas de algoritmos y estructuras de datos.
+- [SQL Practice Set](sql/): 75 Problemas de SQL
 
 Los ejercicios están organizados en archivos individuales con enlaces a sus enunciados originales.
 
